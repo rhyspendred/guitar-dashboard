@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <title>Boutique Studio – Guitar Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <div class="shell-inner">
+      <header>
+        <div class="brand">
+          <div class="brand-title">Boutique Studio</div>
+          <div class="brand-subtitle">Guitar &amp; bass collection dashboard</div>
+        </div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Session ready</span>
+        </div>
+      </header>
+
+      <section class="meta" aria-label="Collection summary">
+        <span>
+          <span class="meta-label">Instruments</span>
+          <span class="pill">3 curated pieces</span>
+        </span>
+        <span>
+          <span class="meta-label">Mood</span>
+          <span class="pill">Boutique • Low light • Warm</span>
+        </span>
+        <span>
+          <span class="meta-label">Focus</span>
+          <span class="pill">Studio tone &amp; feel</span>
+        </span>
+      </section>
+
+      <section class="cards-grid" aria-label="Instrument cards">
+        <!-- Fender -->
+        <article class="card card--fender" aria-label="1977 Fender Telecaster">
+          <div class="card--fender-border">
+            <div class="card--fender-parchment"></div>
+          </div>
+          <div class="card--fender-core">
+            <div class="card-header-row">
+              <h2 class="card-title">1977 Fender Telecaster</h2>
+              <span class="card-year">1977 • Vintage</span>
+            </div>
+
+            <div class="divider" aria-hidden="true"></div>
+
+            <div class="card-meta-row">
+              <span class="card-meta">
+                <span class="card-dot"></span>
+                <span>Ash body</span>
+              </span>
+              <span class="card-meta">
+                <span class="card-dot"></span>
+                <span>Maple neck</span>
+              </span>
+            </div>
+
+            <div class="spec-grid" aria-label="Fender specifications">
+              <div>
+                <div class="spec-label">Tuning</div>
+                <div class="spec-value">Standard E</div>
+              </div>
+              <div>
+                <div class="spec-label">Role</div>
+                <div class="spec-value">Primary studio guitar</div>
+              </div>
+              <div>
+                <div class="spec-label">Pickups</div>
+                <div class="spec-value">Single-coil Tele set</div>
+              </div>
+              <div>
+                <div class="spec-label">Character</div>
+                <div class="spec-value">Bright, articulate, touch-sensitive</div>
+              </div>
+            </div>
+
+            <div class="tag-row" aria-label="Fender tags">
+              <span class="tag tag--highlight">Vintage</span>
+              <span class="tag">Studio favourite</span>
+              <span class="tag">Clean tones</span>
+            </div>
+
+            <p class="card-notes">
+              Warm, broken-in feel with a slightly ambered look. Lives on the neck pickup for spacious clean parts,
+              with just enough bite when pushed.
+            </p>
+          </div>
+        </article>
+
+        <!-- Yamaha Revstar -->
+        <article class="card" aria-label="Yamaha Revstar">
+          <div class="card-header-row">
+            <h2 class="card-title">Yamaha Revstar</h2>
+            <span class="card-year">Modern workhorse</span>
+          </div>
+
+          <div class="divider" aria-hidden="true"></div>
+
+          <div class="card-meta-row">
+            <span class="card-meta">
+              <span class="card-dot"></span>
+              <span>Chambered body</span>
+            </span>
+            <span class="card-meta">
+              <span class="card-dot"></span>
+              <span>Comfort carve</span>
+            </span>
+          </div>
+
+          <div class="spec-grid" aria-label="Revstar specifications">
+            <div>
+              <div class="spec-label">Tuning</div>
+              <div class="spec-value">Drop D / alternate</div>
+            </div>
+            <div>
+              <div class="spec-label">Role</div>
+              <div class="spec-value">Versatile session guitar</div>
+            </div>
+            <div>
+              <div class="spec-label">Pickups</div>
+              <div class="spec-value">Humbuckers with coil split</div>
+            </div>
+            <div>
+              <div class="spec-label">Character</div>
+              <div class="spec-value">Punchy, modern, controlled</div>
+            </div>
+          </div>
+
+          <div class="tag-row" aria-label="Revstar tags">
+            <span class="tag tag--highlight">Session-ready</span>
+            <span class="tag">Rock</span>
+            <span class="tag">Alt tunings</span>
+          </div>
+
+          <p class="card-notes">
+            Quick to dial in and sits neatly in a mix. Ideal for more driven parts where definition and control matter.
+          </p>
+        </article>
+
+        <!-- Squier Jazz Bass -->
+        <article class="card" aria-label="Squier Jazz Bass">
+          <div class="card-header-row">
+            <h2 class="card-title">Squier Jazz Bass</h2>
+            <span class="card-year">Low-end foundation</span>
+          </div>
+
+          <div class="divider" aria-hidden="true"></div>
+
+          <div class="card-meta-row">
+            <span class="card-meta">
+              <span class="card-dot"></span>
+              <span>Offset body</span>
+            </span>
+            <span class="card-meta">
+              <span class="card-dot"></span>
+              <span>Slim neck</span>
+            </span>
+          </div>
+
+          <div class="spec-grid" aria-label="Jazz Bass specifications">
+            <div>
+              <div class="spec-label">Tuning</div>
+              <div class="spec-value">Standard E</div>
+            </div>
+            <div>
+              <div class="spec-label">Role</div>
+              <div class="spec-value">Primary studio bass</div>
+            </div>
+            <div>
+              <div class="spec-label">Pickups</div>
+              <div class="spec-value">Jazz single-coils</div>
+            </div>
+            <div>
+              <div class="spec-label">Character</div>
+              <div class="spec-value">Rounded, supportive, musical</div>
+            </div>
+          </div>
+
+          <div class="tag-row" aria-label="Jazz Bass tags">
+            <span class="tag tag--highlight">Groove</span>
+            <span class="tag">Warm low end</span>
+            <span class="tag">Fingerstyle</span>
+          </div>
+
+          <p class="card-notes">
+            Reliable, quiet in the control room, and easy to shape with EQ. Designed to underpin the track without
+            fighting the guitars.
+          </p>
+        </article>
+      </section>
+
+      <footer>
+        Curated for a boutique studio environment.
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
